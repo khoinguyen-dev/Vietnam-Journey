@@ -1,0 +1,141 @@
+/* General page style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f2;
+    color: #252a32;
+}
+
+/* Skip link: hidden until a keyboard user focuses on it */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background-color: #315d46;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Navigation */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #17191d;
+    padding: 18px 5%;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-nav ul {
+    display: flex;
+    gap: 12px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 20px;
+}
+
+.site-nav a:hover {
+    background-color: #315d46;
+}
+
+.site-nav a:focus-visible {
+    outline: 2px solid white;
+}
+
+/* All images use border, padding and rounded corners */
+img {
+    max-width: 100%;
+    border: 1px solid #cbd2c8;
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.page-heading {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.small-heading {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #315d46;
+}
+
+/* Two-column CSS Grid */
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto 40px;
+}
+
+.place-card {
+    background-color: white;
+    padding: 18px;
+    border: 1px solid #d9ded6;
+    border-radius: 12px;
+}
+
+.place-photos {
+    display: flex;
+    gap: 10px;
+}
+
+.place-photos figure {
+    width: 50%;
+    margin: 0;
+}
+
+.place-photos img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.place-photos figcaption {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.place-card:hover {
+    background-color: #edf1e9;
+}
+
+.site-footer {
+    background-color: #17191d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+.site-footer a {
+    color: white;
+}

@@ -1,0 +1,135 @@
+/* General page style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f2;
+    color: #252a32;
+}
+
+/* Skip link: hidden until a keyboard user focuses on it */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background-color: #315d46;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Navigation */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #17191d;
+    padding: 18px 5%;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-nav ul {
+    display: flex;
+    gap: 12px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 20px;
+}
+
+.site-nav a:hover {
+    background-color: #315d46;
+}
+
+.site-nav a:focus-visible {
+    outline: 2px solid white;
+}
+
+/* All images use border, padding and rounded corners */
+img {
+    max-width: 100%;
+    border: 1px solid #cbd2c8;
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.page-heading,
+.content-section {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.small-heading {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #315d46;
+}
+
+/* Flexbox for the food and culture cards */
+.food-list,
+.culture-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.food-card,
+.culture-card {
+    width: 220px;
+    background-color: white;
+    padding: 14px;
+    border: 1px solid #d9ded6;
+    border-radius: 12px;
+}
+
+.food-card img,
+.culture-card img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+}
+
+/* Style every second food card */
+.food-card:nth-child(even) {
+    background-color: #eaf0e7;
+}
+
+.food-card:hover,
+.culture-card:hover {
+    background-color: #dfe8dc;
+}
+
+.site-footer {
+    background-color: #17191d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+.site-footer a {
+    color: white;
+}
